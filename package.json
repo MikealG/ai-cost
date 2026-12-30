@@ -1,0 +1,24 @@
+{
+  "name": "ai-cost",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "node --experimental-strip-types --test test/*.test.mjs",
+    "pack:zip": "npm run build && cd dist && zip -q -r ../AI-Cost-1.0.0.zip ."
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "esbuild": "^0.28.1",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "AI Cost · AI 创作成本助手",
+  "version": "1.0.0",
+  "description": "在 LibTV 生成按钮旁显示人民币成本，换算平台积分，预估作品预算。数据保存在本机。",
+  "icons": { "128": "logo.png" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Cost · 快捷换算"
+  },
+
+  "permissions": ["storage", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.libtv.com/*", "https://libtv.com/*"],
+      "js": ["libtv.js"]
+    }
+  ]
+}
